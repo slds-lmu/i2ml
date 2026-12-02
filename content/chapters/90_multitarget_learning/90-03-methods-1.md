@@ -11,4 +11,4 @@ In this chapter we introduce the concepts of independent models for targets, mea
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-multitarget-methods-1.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/01-multitarget/01-multitarget-03-methods-1.pdf" >}}

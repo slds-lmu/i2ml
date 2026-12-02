@@ -11,4 +11,4 @@ We introduce performance measures other than accuracy and explain their advantag
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-imbalanced-learning-performance-measures.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/03-imbalanced-learning/03-imbalanced-learning-02-performance-measures.pdf" >}}
