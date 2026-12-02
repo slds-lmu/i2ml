@@ -14,7 +14,7 @@ The term *proximity* refers to the "closeness" between pairs of cases. Proximiti
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-forests-proximities.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/07-forests/07-forests-05-proximities.pdf" >}}
 
 ### Code demo
 

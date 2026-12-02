@@ -12,4 +12,4 @@ In this nutshell chunk, we explore tuning and nested resampling, focusing on the
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-tuning-nutshell.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/09-tuning/09-tuning-06-nutshell.pdf" >}}

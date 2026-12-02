@@ -13,7 +13,7 @@ Hyperparameter tuning is the process of finding good model hyperparameters. In t
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-tuning-tuningproblem.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/09-tuning/09-tuning-02-tuningproblem.pdf" >}}
 
 ### Quiz
 

@@ -14,7 +14,7 @@ Different resampling techniques help to assess the performance of a learner whil
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-evaluation-resampling-1.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/04-eval/04-eval-06-resampling-1.pdf" >}}
 
 ### Code demo
 

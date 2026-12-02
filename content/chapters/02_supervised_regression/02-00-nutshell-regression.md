@@ -12,4 +12,4 @@ In this nutshell chunk, we explore the fundamentals of supervised regression, wh
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-regression-nutshell.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/02-regr/02-regr-05-nutshell.pdf" >}}

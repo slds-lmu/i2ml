@@ -13,7 +13,7 @@ Naive Bayes is a generative approach based on an assumption of conditional indep
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-classification-naivebayes.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/03-classif/03-classif-06-naivebayes.pdf" >}}
 
 ### Code demo
 

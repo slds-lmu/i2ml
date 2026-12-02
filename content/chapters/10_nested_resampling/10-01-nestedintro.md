@@ -13,7 +13,7 @@ Selecting the best model from a set of candidates is an important part of most m
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-nested-nestedintro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/10-nested/10-nested-01-nestedintro.pdf" >}}
 
 ### Code demo
 

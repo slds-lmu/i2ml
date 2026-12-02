@@ -12,4 +12,4 @@ We extend splitting criteria to classification task. Here, we see that there are
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-cart-splitcriteria-classification.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/06-cart/06-cart-04-splitcriteria-classification.pdf" >}}

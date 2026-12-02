@@ -13,7 +13,7 @@ In this section we familiarize ourselves with two simple but popular tuning stra
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-tuning-basicalgos.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/09-tuning/09-tuning-03-basicalgos.pdf" >}}
 
 ### Quiz
 

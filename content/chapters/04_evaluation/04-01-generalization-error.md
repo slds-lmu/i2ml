@@ -13,7 +13,7 @@ It is a crucial part of machine learning to evaluate the performance of a learne
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-evaluation-generr.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/04-eval/04-eval-01-generr.pdf" >}}
 
 ### Quiz
 

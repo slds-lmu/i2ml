@@ -13,7 +13,7 @@ Logistic regression is a discriminant approach toward constructing a classifier.
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-classification-logistic.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/03-classif/03-classif-04-logistic.pdf" >}}
 
 ### Code demo
 

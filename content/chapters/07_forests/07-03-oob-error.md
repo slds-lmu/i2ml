@@ -14,7 +14,7 @@ We introduce the concepts of in-bag and out-of-bag observations and explain how 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-forests-oob.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/07-forests/07-forests-03-oob.pdf" >}}
 
 ### Quiz
 

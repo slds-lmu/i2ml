@@ -13,7 +13,7 @@ The recursive partitioning procedure used to grow a CART usually leads to proble
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-cart-stoppingpruning.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/06-cart/06-cart-06-stoppingpruning.pdf" >}}
 
 ### Quiz
 

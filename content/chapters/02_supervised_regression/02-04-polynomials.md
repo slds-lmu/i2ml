@@ -13,7 +13,7 @@ This section introduces polynomials to obtain more flexible models for the regre
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-regression-polynomials.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/02-regr/02-regr-04-polynomials.pdf" >}}
 
 ### Quiz
 
