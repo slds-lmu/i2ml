@@ -12,4 +12,4 @@ Besides grid search and random search there are several more advanced techniques
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-tuning-advanced.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/09-tuning/09-tuning-04-advanced.pdf" >}}

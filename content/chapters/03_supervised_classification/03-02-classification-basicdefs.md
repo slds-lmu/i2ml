@@ -12,4 +12,4 @@ Although we are primarily interested in actual class labels, classification mode
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-classification-basicdefs.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/03-classif/03-classif-02-basicdefs.pdf" >}}

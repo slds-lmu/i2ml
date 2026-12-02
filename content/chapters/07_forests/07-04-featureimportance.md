@@ -14,4 +14,4 @@ In a complex machine learning model, the contributions of the different features
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-forests-featureimportance.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/07-forests/07-forests-04-featureimportance.pdf" >}}

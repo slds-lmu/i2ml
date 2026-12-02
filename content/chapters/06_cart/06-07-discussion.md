@@ -13,7 +13,7 @@ In this section we discuss the advantages and disadvantages of CART and mention 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-cart-discussion.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/06-cart/06-cart-07-discussion.pdf" >}}
 
 ### Code demo
 

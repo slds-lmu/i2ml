@@ -11,4 +11,4 @@ Roughly speaking, learners (endowed with a specific hyperparameter configuration
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-basics-learner.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/01-ml-basics/01-ml-basics-05-learner.pdf" >}}

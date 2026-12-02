@@ -13,7 +13,7 @@ In this section we familiarize ourselves with essential performance measures for
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-evaluation-measures-regression.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/04-eval/04-eval-02-measures-regression.pdf" >}}
 
 ### Quiz
 

@@ -13,4 +13,4 @@ In this section we investigate random forests, a modification of bagging for tre
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-forests-basics.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/07-forests/07-forests-02-basics.pdf" >}}

@@ -14,4 +14,4 @@ AutoML. In this section we look into pipelines as part of AutoML and how (HPO-) 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-tuning-pipelines.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/09-tuning/09-tuning-05-pipelines.pdf" >}}
