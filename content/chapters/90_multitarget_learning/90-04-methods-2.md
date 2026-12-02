@@ -11,4 +11,4 @@ In this chapter we introduce the Kronecker kernel ridge regression, graph relati
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-multitarget-methods-2.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/01-multitarget/01-multitarget-04-methods-2.pdf" >}}

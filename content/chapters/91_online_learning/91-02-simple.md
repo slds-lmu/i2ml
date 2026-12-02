@@ -11,4 +11,4 @@ In this chapter we introduce the formalization of online learning algorithms and
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-online-learning-simple-learners.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/02-online-learning/02-online-learning-02-simple-learners.pdf" >}}

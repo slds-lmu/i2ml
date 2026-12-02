@@ -11,4 +11,4 @@ In this chapter we introduce loss functions for multi-target prediction problems
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-multitarget-losses.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/01-multitarget/01-multitarget-02-losses.pdf" >}}
