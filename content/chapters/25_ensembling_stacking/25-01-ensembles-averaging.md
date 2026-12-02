@@ -8,4 +8,4 @@ We introduce ensembling, recap bagging and boosting, and cover simple and weight
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-ensembles-averaging.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/09-ensembles/09-ensembles-01-averaging.pdf" >}}

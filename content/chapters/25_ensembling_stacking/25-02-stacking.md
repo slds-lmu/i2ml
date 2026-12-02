@@ -8,4 +8,4 @@ We explain stacking (stacked generalization), how cross-validated stacking avoid
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-ensembles-stacking.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/09-ensembles/09-ensembles-02-stacking.pdf" >}}

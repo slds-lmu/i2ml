@@ -8,4 +8,4 @@ We introduce model-based imputation, where a surrogate model is trained on the o
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-imputation-model-based.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/06-imputation/06-imputation-02-model-based.pdf" >}}

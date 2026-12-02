@@ -8,4 +8,4 @@ We cover how to visualize model performance beyond standard metrics using lift c
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-benchmark-practical.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/11-benchmark/11-benchmark-02-practical.pdf" >}}

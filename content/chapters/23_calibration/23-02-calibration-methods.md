@@ -8,4 +8,4 @@ We cover methods for calibrating predicted probabilities and best practices for 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-calibration-methods.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/07-calibration/07-calibration-02-calibrating-probabilities.pdf" >}}

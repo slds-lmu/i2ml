@@ -8,4 +8,4 @@ We cover feature engineering for time series including calendar features, cyclic
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-timeseries-features.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/12-timeseries/12-timeseries-02-features.pdf" >}}

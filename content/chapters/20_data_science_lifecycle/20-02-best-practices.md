@@ -8,4 +8,4 @@ We present a 10-step workflow for ML competitions, covering how to plan an end-t
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-best-practices.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/02-lifecycle/02-lifecycle-02-best-practices.pdf" >}}
