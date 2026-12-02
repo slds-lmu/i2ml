@@ -8,4 +8,4 @@ We introduce time series forecasting, explain how to apply tree-based models to 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-timeseries-intro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/12-timeseries/12-timeseries-01-intro.pdf" >}}

@@ -8,4 +8,4 @@ We explain the difference between calibration and discrimination, how to diagnos
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-calibration-discrimination.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/07-calibration/07-calibration-01-calibration-discrimination.pdf" >}}

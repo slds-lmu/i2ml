@@ -8,4 +8,4 @@ We cover one-hot encoding and target/impact encoding for categorical features.
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-preprocessing-categorical-encoding.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/04-preproc/04-preproc-01-categ-encod.pdf" >}}

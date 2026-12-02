@@ -8,4 +8,4 @@ We cover simple univariate imputation strategies (mean, median, mode, out-of-ran
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-imputation-simple.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/06-imputation/06-imputation-01-simple.pdf" >}}

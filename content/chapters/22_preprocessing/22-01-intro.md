@@ -8,4 +8,4 @@ We place feature engineering in the ML workflow and pipeline context, explain ho
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-preprocessing-intro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/04-preproc/extra/04-preproc-preprocessing-intro.pdf" >}}
