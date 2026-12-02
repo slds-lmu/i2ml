@@ -8,4 +8,4 @@ In this section, we introduce source coding and discuss how entropy can be under
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-info-sourcecoding.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/03-information-theory/03-information-theory-09-sourcecoding.pdf" >}}

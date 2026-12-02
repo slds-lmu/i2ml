@@ -12,4 +12,4 @@ We dive into how proper scoring rules - like log loss and the Brier score (unlik
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/main/slides-pdf/slides-advriskmin-proper-scoring-rules.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/main/slides-pdf/01-advriskmin/01-advriskmin-13-proper-scoring-rules.pdf" >}}

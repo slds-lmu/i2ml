@@ -12,4 +12,4 @@ We introduce key properties of loss functions and explore how these influence mo
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-advriskmin-losses-properties.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/01-advriskmin/01-advriskmin-02-losses-properties.pdf" >}}

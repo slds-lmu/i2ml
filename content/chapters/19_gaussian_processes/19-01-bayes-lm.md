@@ -12,5 +12,5 @@ We begin by reviewing the Bayesian formulation of a linear model and show that i
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/main/slides-pdf/slides-gp-bayes-lm.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/main/slides-pdf/10-gaussian-processes/10-gaussian-processes-03-bayes-lm.pdf" >}}
 
