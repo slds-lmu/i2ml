@@ -12,4 +12,4 @@ In this section, we demonstrate regularization in non-linear models like neural 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-regu-nonlin.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/05-regularization/05-regularization-07-nonlin.pdf" >}}

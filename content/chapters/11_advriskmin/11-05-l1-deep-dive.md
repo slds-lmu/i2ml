@@ -8,4 +8,4 @@ In this **deep dive**, we revisit \\(L1\\) loss and derive its risk minimizer --
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-advriskmin-regression-l1-deepdive.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/01-advriskmin/01-advriskmin-05-regression-l1-deepdive.pdf" >}}

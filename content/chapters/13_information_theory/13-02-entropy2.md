@@ -12,4 +12,4 @@ We continue our discussion about entropy and introduce joint entropy, the unique
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-info-entropy2.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/03-information-theory/03-information-theory-02-entropy2.pdf" >}}

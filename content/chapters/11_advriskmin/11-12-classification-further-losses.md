@@ -12,4 +12,4 @@ In this section, we introduce and discuss the following advanced classification 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-advriskmin-classification-furtherlosses.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/01-advriskmin/01-advriskmin-12-classification-furtherlosses.pdf" >}}

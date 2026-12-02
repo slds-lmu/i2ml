@@ -12,4 +12,4 @@ In this section, we show examples of how \\(k\\)-NN and the linear model suffer 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-cod-examples.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/04-cod/04-cod-02-examples.pdf" >}}

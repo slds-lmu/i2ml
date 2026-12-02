@@ -12,4 +12,4 @@ In this section, we introduce the elastic net as a combination of Ridge and Lass
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-regu-enetlogreg.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/05-regularization/05-regularization-05-enetlogreg.pdf" >}}
