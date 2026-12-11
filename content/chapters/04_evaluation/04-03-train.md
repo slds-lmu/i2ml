@@ -12,4 +12,4 @@ There are two types of errors: training errors and test errors. The focus of thi
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-evaluation-train.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/04-eval/04-eval-03-train.pdf" >}}

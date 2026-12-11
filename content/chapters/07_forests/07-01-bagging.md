@@ -13,7 +13,7 @@ Bagging (bootstrap aggregation) is a method for combining many models into a met
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-forests-bagging.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/07-forests/07-forests-01-bagging.pdf" >}}
 
 ### Quiz
 

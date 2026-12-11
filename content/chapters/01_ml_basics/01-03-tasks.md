@@ -12,4 +12,4 @@ The tasks of supervised learning can roughly be divided in two categories: regre
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-basics-task.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/01-ml-basics/01-ml-basics-03-task.pdf" >}}

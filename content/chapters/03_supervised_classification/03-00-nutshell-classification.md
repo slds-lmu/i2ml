@@ -12,4 +12,4 @@ In this nutshell chunk, we delve into the basics of supervised classification, w
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-classification-nutshell.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/03-classif/03-classif-07-nutshell.pdf" >}}

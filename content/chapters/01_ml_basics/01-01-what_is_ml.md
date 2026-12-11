@@ -12,4 +12,4 @@ As subtopic of artificial intelligence, machine learning is a mathematically wel
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-basics-whatisml.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/01-ml-basics/01-ml-basics-01-whatisml.pdf" >}}

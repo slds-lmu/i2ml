@@ -13,4 +13,4 @@ The simplest method to achieve an untouched test set is a 3-way split: the model
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-nested-trainvalidtest.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/10-nested/10-nested-02-trainvalidtest.pdf" >}}

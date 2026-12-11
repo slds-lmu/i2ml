@@ -18,7 +18,7 @@
 - if no video is given or no pdf file is present: delete yaml param completely
 - to include pdfs, use [pdfjs](https://github.com/anvithks/hugo-embed-pdf-shortcode):
   - For Files: `{{< pdfjs file="slides-regression-losses.pdf" >}}`. The pdf has to be in the same directory as the md file.
-  - As URL: `{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-regression-losses.pdf" >}}`. If a URL is used, a download button is created instead a preview of the slides.
+  - As URL: `{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/01-ml-basics/01-ml-basics-06-riskminimization.pdf" >}}`. If a URL is used, a download button is created instead a preview of the slides.
 - if you add a markdown or html link to a file that is in the same directory
   - you should use the shortcode `{{< fileurl file="cheatsheet_notation.pdf" >}}`
   - if you link to `../file.pdf` it will break in the index pages

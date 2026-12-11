@@ -12,4 +12,4 @@ While model parameters are optimized during training, hyperparameters must be sp
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/slides-tuning-intro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/tree/master/slides-pdf/09-tuning/09-tuning-01-intro.pdf" >}}

@@ -13,7 +13,7 @@ Nearly all supervised learning algorithms can be described in terms of three com
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-basics-learnercomponents-hro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/01-ml-basics/01-ml-basics-08-learnercomponents-hro.pdf" >}}
 
 ### Quiz
 

@@ -12,4 +12,4 @@ In this nutshell chunk, we unravel the workings of CARTs (Classification and Reg
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/slides-cart-nutshell.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_i2ml/blob/master/slides-pdf/06-cart/06-cart-08-nutshell.pdf" >}}
