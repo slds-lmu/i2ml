@@ -11,5 +11,5 @@ We define the phenomenon of imbalanced data sets and explain its consequences on
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-imbalanced-learning-intro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/03-imbalanced-learning/03-imbalanced-learning-01-intro.pdf" >}}
 

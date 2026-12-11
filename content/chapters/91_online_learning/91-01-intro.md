@@ -11,4 +11,4 @@ In this chapter we explain the differences between online and batch learning, th
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/slides-online-learning-intro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_advml/blob/main/slides-pdf/02-online-learning/02-online-learning-01-intro.pdf" >}}
