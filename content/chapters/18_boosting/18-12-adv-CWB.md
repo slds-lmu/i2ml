@@ -12,4 +12,4 @@ We explain the details of nonlinear BLs and splines, decomposition for splines, 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/main/slides-pdf/slides-boosting-cwb-advanced.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/main/slides-pdf/08-boosting/08-boosting-12-cwb-advanced.pdf" >}}

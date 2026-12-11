@@ -12,4 +12,4 @@ In this section, we motivate regularization from a Bayesian perspective, showing
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-regu-bayes.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/05-regularization/05-regularization-08-bayes.pdf" >}}

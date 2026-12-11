@@ -8,4 +8,4 @@ In this section, we consider Ridge regression as row-augmentation and as minimiz
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-regu-ridge-deepdive.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/05-regularization/05-regularization-13-ridge-deepdive.pdf" >}}

@@ -8,4 +8,4 @@ In this section, we prove the previously stated proposition regarding soft-thres
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-regu-lasso-deepdive.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/05-regularization/05-regularization-14-lasso-deepdive.pdf" >}}

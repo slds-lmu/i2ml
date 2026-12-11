@@ -12,4 +12,4 @@ Information theory also provides means of quantifying relations between two rand
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-info-mutual-info2.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/03-information-theory/03-information-theory-08-mutual-info2.pdf" >}}

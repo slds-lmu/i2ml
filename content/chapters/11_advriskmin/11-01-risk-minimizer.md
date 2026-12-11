@@ -12,4 +12,4 @@ We introduce important concepts in theoretical risk minimization: risk minimizer
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-advriskmin-risk-minimization-basics.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/01-advriskmin/01-advriskmin-01-risk-minimization-basics.pdf" >}}

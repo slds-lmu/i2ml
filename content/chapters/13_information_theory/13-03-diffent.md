@@ -12,4 +12,4 @@ In this section, we extend the definition of entropy to the continuous case.
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-info-diffent.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/03-information-theory/03-information-theory-03-diffent.pdf" >}}

@@ -12,4 +12,4 @@ In this section, we introduce important theoretical background on nonlinear SVMs
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/slides-nonlinsvm-rkhs-repr.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/raw/main/slides-pdf/07-nonlinear-svm/07-nonlinear-svm-04-rkhs-repr.pdf" >}}
