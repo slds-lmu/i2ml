@@ -8,4 +8,4 @@ We introduce the main phases of the data science lifecycle and identify essentia
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-lifecycle.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/02-lifecycle/02-lifecycle-01-lifecycle.pdf" >}}

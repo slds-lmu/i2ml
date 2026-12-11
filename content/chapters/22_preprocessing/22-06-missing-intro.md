@@ -8,4 +8,4 @@ We motivate the problem of missing data, show how to visualize missingness in a 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-imputation-intro.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/06-imputation/extra/06-imputation-imputation-intro.pdf" >}}

@@ -8,4 +8,4 @@ We explain why and when to transform the target variable using log, Box-Cox, and
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-preprocessing-target-transformations.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/04-preproc/04-preproc-05-target-transform.pdf" >}}

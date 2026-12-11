@@ -12,4 +12,4 @@ integrated selection do not always work.
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-fs-motivating-examples.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_sl/blob/014d5a9dd0c367589e1badf4ed7b373d67f3580c/slides-pdf/slides-fs-motivating-examples.pdf" >}}

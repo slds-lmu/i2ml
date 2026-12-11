@@ -8,4 +8,4 @@ We discuss what questions benchmarks can answer, the value of hypothesis tests, 
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-benchmark-hypothesis-testing.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/11-benchmark/11-benchmark-01-hypothesis.pdf" >}}

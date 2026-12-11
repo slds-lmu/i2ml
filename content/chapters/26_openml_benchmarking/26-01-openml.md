@@ -8,4 +8,4 @@ We explain why benchmarking is needed beyond theoretical analysis, present the s
 
 ### Lecture slides
 
-{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/slides-openml.pdf" >}}
+{{< pdfjs file="https://github.com/slds-lmu/lecture_appml/blob/main/slides-pdf/10-parallel/10-parallel-03-openml.pdf" >}}
